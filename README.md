@@ -19,3 +19,4 @@ EBA Öğrencilerim sayfasında her öğrenciye tek tek aile eğitim bülteni / e
 1. Panelden PDF dosyasını, kapak fotoğrafını, etkinlik adını, web sitesini, etkinlik tipini ve tarihi seçin.
 2. Önce bir öğrencinin formunu elle açıp **"1. Açık Formu Doldur (Test)"** butonuyla bilgileri kontrol edin.
 3. Sorun yoksa tüm pencereleri kapatıp **"2. Tüm Sınıfa Uygula"** butonuna basın.
+4. Sorumluluk Reddi: Bu proje bağımsız olarak geliştirilmiş açık kaynaklı bir araçtır. Millî Eğitim Bakanlığı (MEB) veya EBA ile hiçbir resmi bağı yoktur.
