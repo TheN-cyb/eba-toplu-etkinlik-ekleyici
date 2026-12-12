@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "EBA Toplu Etkinlik Ekleme",
+  "version": "1.0",
+  "description": "EBA Öğrencilerim sayfasında toplu etkinlik ve bülten eklemeyi otomatikleştirir.",
+  "content_scripts": [
+    {
+      "matches": ["*://*.eba.gov.tr/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
